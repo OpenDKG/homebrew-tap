@@ -1,4 +1,4 @@
-﻿cask "locktier" do
+cask "locktier" do
   arch arm: "osx-arm64", intel: "osx-x64"
   version "1.3.4,28"
 

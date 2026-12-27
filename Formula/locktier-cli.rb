@@ -1,4 +1,4 @@
-﻿class LocktierCli < Formula
+class LocktierCli < Formula
   desc "Local-first 13-layer endpoint shield, AI agent & MCP guard, and AI Security Gateway CLI"
   homepage "https://opendkg.org/locktier/"
   version "1.3.4"
