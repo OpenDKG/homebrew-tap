@@ -1,22 +1,22 @@
 class LocktierCli < Formula
   desc "Local-first 13-layer endpoint shield, AI agent & MCP guard, and AI Security Gateway CLI"
   homepage "https://opendkg.org/locktier/"
-  version "1.3.7"
+  version "1.3.8"
   license "GPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/OpenDKG/LockTier/releases/download/v1.3.7/locktier-cli-osx-arm64.tar.gz"
-      sha256 "9a02a1f44e1c2761b959c0f34a5afe2b163a407002d639d6572d78682940456e"
+      url "https://github.com/OpenDKG/LockTier/releases/download/v1.3.8/locktier-cli-osx-arm64.tar.gz"
+      sha256 "8433fd538748fae8ce076370483d8a26a62c2abdb0c6d73f3d0a82ae04aada47"
     else
-      url "https://github.com/OpenDKG/LockTier/releases/download/v1.3.7/locktier-cli-osx-x64.tar.gz"
-      sha256 "c1e761b2a54e60ff5a32ed5defa75602277ed386bb5dad348a394184bd22dacc"
+      url "https://github.com/OpenDKG/LockTier/releases/download/v1.3.8/locktier-cli-osx-x64.tar.gz"
+      sha256 "64b4e7a449b1868a99c4780344983998be0e19724d13172a6915688e2455e177"
     end
   end
 
   on_linux do
-    url "https://github.com/OpenDKG/LockTier/releases/download/v1.3.7/locktier-cli-linux-x64.tar.gz"
-    sha256 "5e87d3211d60e45db3098d7381e6124113b1e7d5c7dd9b078185a7a2a39f3fe8"
+    url "https://github.com/OpenDKG/LockTier/releases/download/v1.3.8/locktier-cli-linux-x64.tar.gz"
+    sha256 "4af8c56d1fe4c7297c19570c1734ee848460a084ac4c7762629a233450154ea5"
   end
 
   def install
@@ -24,6 +24,6 @@ class LocktierCli < Formula
   end
 
   test do
-    assert_match "1.3.7", shell_output("#{bin}/locktier version")
+    assert_match "1.3.8", shell_output("#{bin}/locktier version")
   end
 end
