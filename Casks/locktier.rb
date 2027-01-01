@@ -1,9 +1,9 @@
 cask "locktier" do
   arch arm: "osx-arm64", intel: "osx-x64"
-  version "1.5.6,35"
+  version "1.5.7,35"
 
-  sha256 arm:   "29ddb9577554f24af8fad3e8ed42b0d18fcd48aa4c9192b742d8ed79a31990f7",
-         intel: "09e20c31e1ed9f7e677bae40ccdb32ae891c1cd9f2aeefc3d91f2d982e8aab4a"
+  sha256 arm:   "a08b61c68f4181cd0318be9f677c8e9ae1db34eed30c6d75916b7a6c718f743a",
+         intel: "b4f6d879b52f4e38257cd9e815a1d9558d7f0aeb9e6b2e0b85e8b314b2c2f5ef"
 
   url "https://github.com/OpenDKG/LockTier/releases/download/v#{version.csv.first}/LockTier-#{version.csv.first}-#{version.csv.second}-#{arch}-adhoc.zip"
   name "LockTier"
